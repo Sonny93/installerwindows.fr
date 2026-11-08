@@ -7,12 +7,11 @@ peerDependencyRules:
     '@adonisjs/ally>@adonisjs/inertia': '5'
 
 minimumReleaseAgeExclude:
+  - '@minimalstuff/*'
   - '@adonisjs/assembler@8.5.2'
   - '@adonisjs/core@7.5.2'
   - '@adonisjs/http-server@9.3.1'
   - '@poppinss/utils@7.1.1'
-  - '@minimalstuff/tooling@0.7.0'
-  - '@minimalstuff/ui@4.2.2 || 4.3.2'
   - '@oxlint-tsgolint/darwin-arm64@7.0.2005'
   - '@oxlint-tsgolint/darwin-x64@7.0.2005'
   - '@oxlint-tsgolint/linux-arm64@7.0.2005'
