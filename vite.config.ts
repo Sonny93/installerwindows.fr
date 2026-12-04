@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	plugins: [
 		react(),
-		UnoCSS(),
+		UnoCSS({ inspector: false }),
 		adonisjs({
 			entryPoints: ['inertia/app.tsx'],
 			serverEntryPoints: ['inertia/ssr.tsx'],
