@@ -86,7 +86,7 @@
 		"unist-util-visit": "^5.2.0"
 	},
 	"devDependencies": {
-		"@adonisjs/assembler": "^8.6.0",
+		"@adonisjs/assembler": "^8.6.2",
 		"@adonisjs/tsconfig": "^2.0.0",
 		"@japa/api-client": "^3.2.1",
 		"@japa/assert": "^4.2.0",
